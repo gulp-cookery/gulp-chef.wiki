@@ -1,5 +1,3 @@
-## Getting Started
-
 ### Install gulp cli 4.0 globally
 
 ``` bash
